@@ -1,0 +1,12 @@
+export const WEBFLOW_DESIGNER_HOST_SUFFIX = ".design.webflow.com";
+export const SYNC_ENABLED_STORAGE_KEY = "webflow-class-sync-enabled";
+export const DEFAULT_SYNC_ENABLED = true;
+export const TOAST_CLASS_NAME_LIMIT = 4;
+export const TOAST_DURATION_MS = 3500;
+export const TOAST_CONTAINER_ID = "webflow-class-sync-toast-container";
+export const BRIDGE_REQUEST_EVENT = "webflow-class-sync:bridge-request";
+export const BRIDGE_RESPONSE_EVENT = "webflow-class-sync:bridge-response";
+export const BRIDGE_SCRIPT_ELEMENT_ID = "webflow-class-sync-bridge";
+export const BRIDGE_RESPONSE_TIMEOUT_MS = 150;
+export const CONTENT_SCRIPT_READY_ATTRIBUTE = "data-webflow-class-sync";
+export const SYNC_ENABLED_ATTRIBUTE = "data-webflow-class-sync-enabled";

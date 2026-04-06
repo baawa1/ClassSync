@@ -1,0 +1,23 @@
+{
+  "name": "webflow-class-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that syncs pasted Webflow classes to the current project styles.",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:watch": "node build.mjs --watch",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.24",
+    "@types/jest": "^29.5.12",
+    "esbuild": "^0.25.2",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

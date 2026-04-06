@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webflow Class Sync</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        margin: 0;
+        width: 320px;
+        padding: 16px;
+        background: #f5f1e8;
+        color: #1e293b;
+      }
+
+      main {
+        display: grid;
+        gap: 12px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      label {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px;
+        border-radius: 12px;
+        background: #ffffff;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Webflow Class Sync</h1>
+      <p>
+        Reuse matching Webflow classes during paste so your project styles win.
+      </p>
+      <label for="sync-toggle">
+        Enable class sync
+        <input id="sync-toggle" type="checkbox" />
+      </label>
+      <p id="sync-status" aria-live="polite"></p>
+    </main>
+    <script src="./popup.js"></script>
+  </body>
+</html>
